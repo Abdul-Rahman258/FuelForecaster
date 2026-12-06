@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-05T02:48:26.315312",
+    "last_updated": "2026-12-06T02:09:58.344550",
     "source": "Autonomous Daily Scraper (Live API + Web)",
     "macro_indicators": {
-        "usd_pkr": 276.1,
-        "brent_crude": 91.44
+        "usd_pkr": 276.16,
+        "brent_crude": 91.63
     },
     "rates": {
         "petrol": 390.79,
