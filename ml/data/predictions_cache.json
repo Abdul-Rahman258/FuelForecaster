@@ -1,18 +1,18 @@
 {
     "status": "ready",
-    "date": "2026-12-18",
-    "7_day_avg_oil": 87.25,
-    "7_day_avg_pkr": 276.51,
-    "estimated_c_and_f_pkr": 24125.5,
+    "date": "2026-12-19",
+    "7_day_avg_oil": 88.23,
+    "7_day_avg_pkr": 276.81,
+    "estimated_c_and_f_pkr": 24422.95,
     "confidence_score": 0.9712,
     "fiscal_panic_score": 0.0,
     "orchestrator": {
-        "final_delta": -19.59,
-        "raw_economic_cost": -19.59,
+        "final_delta": -17.53,
+        "raw_economic_cost": -17.53,
         "political_subsidy_applied": 0.0,
         "experts": {
             "Mathematician (OGRA)": {
-                "prediction": -22.01,
+                "prediction": -19.95,
                 "weight": 1.0
             },
             "The Insider (FBR Tracker)": {
@@ -40,18 +40,18 @@
     "forecast_3_day": [
         {
             "day": 1,
-            "price": 371.2,
-            "delta": -19.59
+            "price": 373.26,
+            "delta": -17.53
         },
         {
             "day": 2,
-            "price": 361.4,
-            "delta": -9.79
+            "price": 364.5,
+            "delta": -8.77
         },
         {
             "day": 3,
-            "price": 356.51,
-            "delta": -4.9
+            "price": 360.11,
+            "delta": -4.38
         }
     ],
     "fuels": {
@@ -61,8 +61,8 @@
             "shortName": "Super 92",
             "badge": "OGRA Regulated",
             "todayPrice": 390.79,
-            "predictedPrice": 371.2,
-            "expectedDelta": -19.59,
+            "predictedPrice": 373.26,
+            "expectedDelta": -17.53,
             "direction": "DROP",
             "advice": "Hold on! Wait until tomorrow morning."
         },
@@ -72,8 +72,8 @@
             "shortName": "Diesel HSD",
             "badge": "Commercial / SUV",
             "todayPrice": 424.92,
-            "predictedPrice": 402.98,
-            "expectedDelta": -21.94,
+            "predictedPrice": 405.29,
+            "expectedDelta": -19.63,
             "direction": "DROP",
             "advice": "Hold on! Wait until tomorrow morning."
         },
@@ -83,8 +83,8 @@
             "shortName": "High Octane 95/97",
             "badge": "Turbo & Luxury",
             "todayPrice": 415.5,
-            "predictedPrice": 392.38,
-            "expectedDelta": -23.12,
+            "predictedPrice": 394.81,
+            "expectedDelta": -20.69,
             "direction": "DROP",
             "advice": "Hold on! Wait until tomorrow morning."
         }
